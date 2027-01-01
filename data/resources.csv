@@ -1,0 +1,5 @@
+id,name,skills,shift_start_hour,shift_end_hour,daily_capacity_hours
+R1,Backend & QA Lead,backend;qa,9,17,8
+R2,Frontend Specialist,frontend,10,18,8
+R3,Platform & DevOps Engineer,devops;backend;qa,8,16,8
+R4,Fullstack & QA Engineer,frontend;qa;backend,9,17,7

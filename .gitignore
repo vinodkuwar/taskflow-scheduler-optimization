@@ -1,0 +1,32 @@
+# Python virtual environments & cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Node.js & Frontend build output
+node_modules/
+frontend/dist/
+dist/
+*.local
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Database & generated runtime files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs & OS/Editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

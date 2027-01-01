@@ -1,0 +1,13 @@
+id,name,duration_hours,deadline_hour,priority,required_skills,dependencies,status
+T1,Core Auth & API Gateway,4,24,3,backend,,scheduled
+T2,Dashboard UI Shell,6,32,2,frontend,T1,scheduled
+T3,Auth Integration QA,2,20,5,qa,T1,scheduled
+T4,Database Migration Engine,8,40,1,backend,,pending
+T5,Telemetry Collector Service,4,36,4,backend,T1,pending
+T6,Gantt Timeline Component,6,48,3,frontend,T2,pending
+T7,E2E Regression Suite,3,52,4,qa,T2;T3,pending
+T8,CI/CD Pipeline Hardening,4,30,5,devops,,pending
+T9,Container Autoscaler Policy,5,56,2,devops,T8,pending
+T10,API Rate Limiter Middleware,3,28,4,backend,T1,pending
+T11,Accessibility Audit & Fixes,4,60,2,frontend;qa,T6,pending
+T12,Production Load Test,4,64,3,qa;devops,T5;T9,pending
